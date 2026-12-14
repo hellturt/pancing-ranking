@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark">
+    <title>Leaderboard | Pancing Mini</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <script src="./script/script.js" defer></script>
+</head>
+
+<body>
+    <main class="leaderboard">
+        <header class="section-header">
+            <h1>Kolam 3 Sahabat | Rankings</h1>
+            <div class="summary">
+                <div id="catch-count">0 qualified catches</div>
+                <div id="target-weight" class="target">Target Weight: –</div>
+            </div>
+        </header>
+
+        <div id="status" class="status">Loading leaderboard…</div>
+        <div id="content" hidden>
+            <section id="podium" class="podium" aria-label="Top three catches"></section>
+            <section id="scoreboard" class="scoreboard-grid" aria-label="Remaining rankings"></section>
+        </div>
+    </main>
+
+    <input id="file-input" type="file" accept="application/json,.json">
+</body>
+
+</html>
