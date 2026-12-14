@@ -1,1047 +1,9 @@
 [
     {
-        "name": "Peserta 001",
-        "rodNumber": 1,
-        "weightGrams": 1337,
-        "caughtAt": "2026-12-14T00:00:00.000Z"
-    },
-    {
-        "name": "Peserta 002",
-        "rodNumber": 2,
-        "weightGrams": 1674,
-        "caughtAt": "2026-12-14T00:03:00.000Z"
-    },
-    {
-        "name": "Peserta 003",
-        "rodNumber": 3,
-        "weightGrams": 2011,
-        "caughtAt": "2026-12-14T00:06:00.000Z"
-    },
-    {
-        "name": "Peserta 004",
-        "rodNumber": 4,
-        "weightGrams": 2348,
-        "caughtAt": "2026-12-14T00:09:00.000Z"
-    },
-    {
-        "name": "Peserta 005",
-        "rodNumber": 5,
-        "weightGrams": 2685,
-        "caughtAt": "2026-12-14T00:12:00.000Z"
-    },
-    {
-        "name": "Peserta 006",
-        "rodNumber": 6,
-        "weightGrams": 3022,
-        "caughtAt": "2026-12-14T00:15:00.000Z"
-    },
-    {
-        "name": "Peserta 007",
-        "rodNumber": 7,
-        "weightGrams": 3359,
-        "caughtAt": "2026-12-14T00:18:00.000Z"
-    },
-    {
-        "name": "Peserta 008",
-        "rodNumber": 8,
-        "weightGrams": 3696,
-        "caughtAt": "2026-12-14T00:21:00.000Z"
-    },
-    {
-        "name": "Peserta 009",
-        "rodNumber": 9,
-        "weightGrams": 8173,
-        "caughtAt": "2026-12-14T00:24:00.000Z"
-    },
-    {
-        "name": "Peserta 010",
-        "rodNumber": 10,
-        "weightGrams": 4370,
-        "caughtAt": "2026-12-14T00:27:00.000Z"
-    },
-    {
-        "name": "Peserta 011",
-        "rodNumber": 11,
-        "weightGrams": 4707,
-        "caughtAt": "2026-12-14T00:30:00.000Z"
-    },
-    {
-        "name": "Peserta 012",
-        "rodNumber": 12,
-        "weightGrams": 5044,
-        "caughtAt": "2026-12-14T00:33:00.000Z"
-    },
-    {
-        "name": "Peserta 013",
-        "rodNumber": 13,
-        "weightGrams": 5381,
-        "caughtAt": "2026-12-14T00:36:00.000Z"
-    },
-    {
-        "name": "Peserta 014",
-        "rodNumber": 14,
-        "weightGrams": 5718,
-        "caughtAt": "2026-12-14T00:39:00.000Z"
-    },
-    {
-        "name": "Peserta 015",
-        "rodNumber": 15,
-        "weightGrams": 6055,
-        "caughtAt": "2026-12-14T00:42:00.000Z"
-    },
-    {
-        "name": "Peserta 016",
-        "rodNumber": 16,
-        "weightGrams": 6392,
-        "caughtAt": "2026-12-14T00:45:00.000Z"
-    },
-    {
-        "name": "Peserta 017",
-        "rodNumber": 17,
-        "weightGrams": 6729,
-        "caughtAt": "2026-12-14T00:48:00.000Z"
-    },
-    {
-        "name": "Peserta 018",
-        "rodNumber": 18,
-        "weightGrams": 7345,
-        "caughtAt": "2026-12-14T00:51:00.000Z"
-    },
-    {
-        "name": "Peserta 019",
-        "rodNumber": 19,
-        "weightGrams": 1202,
-        "caughtAt": "2026-12-14T00:54:00.000Z"
-    },
-    {
-        "name": "Peserta 020",
-        "rodNumber": 20,
-        "weightGrams": 1539,
-        "caughtAt": "2026-12-14T00:57:00.000Z"
-    },
-    {
-        "name": "Peserta 021",
-        "rodNumber": 21,
-        "weightGrams": 1876,
-        "caughtAt": "2026-12-14T01:00:00.000Z"
-    },
-    {
-        "name": "Peserta 022",
-        "rodNumber": 22,
-        "weightGrams": 2213,
-        "caughtAt": "2026-12-14T01:03:00.000Z"
-    },
-    {
-        "name": "Peserta 023",
-        "rodNumber": 23,
-        "weightGrams": 2550,
-        "caughtAt": "2026-12-14T01:06:00.000Z"
-    },
-    {
-        "name": "Peserta 024",
-        "rodNumber": 24,
-        "weightGrams": 2887,
-        "caughtAt": "2026-12-14T01:09:00.000Z"
-    },
-    {
-        "name": "Peserta 025",
-        "rodNumber": 25,
-        "weightGrams": 7250,
-        "caughtAt": "2026-12-14T01:12:00.000Z"
-    },
-    {
-        "name": "Peserta 026",
-        "rodNumber": 26,
-        "weightGrams": 3561,
-        "caughtAt": "2026-12-14T01:15:00.000Z"
-    },
-    {
-        "name": "Peserta 027",
-        "rodNumber": 27,
-        "weightGrams": 8218,
-        "caughtAt": "2026-12-14T01:18:00.000Z"
-    },
-    {
-        "name": "Peserta 028",
-        "rodNumber": 28,
-        "weightGrams": 4235,
-        "caughtAt": "2026-12-14T01:21:00.000Z"
-    },
-    {
-        "name": "Peserta 029",
-        "rodNumber": 29,
-        "weightGrams": 4572,
-        "caughtAt": "2026-12-14T01:24:00.000Z"
-    },
-    {
-        "name": "Peserta 030",
-        "rodNumber": 30,
-        "weightGrams": 4909,
-        "caughtAt": "2026-12-14T01:27:00.000Z"
-    },
-    {
-        "name": "Peserta 031",
-        "rodNumber": 31,
-        "weightGrams": 5246,
-        "caughtAt": "2026-12-14T01:30:00.000Z"
-    },
-    {
-        "name": "Peserta 032",
-        "rodNumber": 32,
-        "weightGrams": 5583,
-        "caughtAt": "2026-12-14T01:33:00.000Z"
-    },
-    {
-        "name": "Peserta 033",
-        "rodNumber": 33,
-        "weightGrams": 5920,
-        "caughtAt": "2026-12-14T01:36:00.000Z"
-    },
-    {
-        "name": "Peserta 034",
-        "rodNumber": 34,
-        "weightGrams": 6257,
-        "caughtAt": "2026-12-14T01:39:00.000Z"
-    },
-    {
-        "name": "Peserta 035",
-        "rodNumber": 35,
-        "weightGrams": 6594,
-        "caughtAt": "2026-12-14T01:42:00.000Z"
-    },
-    {
-        "name": "Peserta 036",
-        "rodNumber": 36,
-        "weightGrams": 7390,
-        "caughtAt": "2026-12-14T01:45:00.000Z"
-    },
-    {
-        "name": "Peserta 037",
-        "rodNumber": 37,
-        "weightGrams": 1067,
-        "caughtAt": "2026-12-14T01:48:00.000Z"
-    },
-    {
-        "name": "Peserta 038",
-        "rodNumber": 38,
-        "weightGrams": 1404,
-        "caughtAt": "2026-12-14T01:51:00.000Z"
-    },
-    {
-        "name": "Peserta 039",
-        "rodNumber": 39,
-        "weightGrams": 1741,
-        "caughtAt": "2026-12-14T01:54:00.000Z"
-    },
-    {
-        "name": "Peserta 040",
-        "rodNumber": 40,
-        "weightGrams": 2078,
-        "caughtAt": "2026-12-14T01:57:00.000Z"
-    },
-    {
-        "name": "Peserta 041",
-        "rodNumber": 41,
-        "weightGrams": 2415,
-        "caughtAt": "2026-12-14T02:00:00.000Z"
-    },
-    {
-        "name": "Peserta 042",
-        "rodNumber": 42,
-        "weightGrams": 2752,
-        "caughtAt": "2026-12-14T02:03:00.000Z"
-    },
-    {
-        "name": "Peserta 043",
-        "rodNumber": 43,
-        "weightGrams": 3089,
-        "caughtAt": "2026-12-14T02:06:00.000Z"
-    },
-    {
-        "name": "Peserta 044",
-        "rodNumber": 44,
-        "weightGrams": 3426,
-        "caughtAt": "2026-12-14T02:09:00.000Z"
-    },
-    {
-        "name": "Peserta 045",
-        "rodNumber": 45,
-        "weightGrams": 8263,
-        "caughtAt": "2026-12-14T02:12:00.000Z"
-    },
-    {
-        "name": "Peserta 046",
-        "rodNumber": 46,
-        "weightGrams": 4100,
-        "caughtAt": "2026-12-14T02:15:00.000Z"
-    },
-    {
-        "name": "Peserta 047",
-        "rodNumber": 47,
-        "weightGrams": 4437,
-        "caughtAt": "2026-12-14T02:18:00.000Z"
-    },
-    {
-        "name": "Peserta 048",
-        "rodNumber": 48,
-        "weightGrams": 4774,
-        "caughtAt": "2026-12-14T02:21:00.000Z"
-    },
-    {
-        "name": "Peserta 049",
-        "rodNumber": 49,
-        "weightGrams": 5111,
-        "caughtAt": "2026-12-14T02:24:00.000Z"
-    },
-    {
-        "name": "Peserta 050",
-        "rodNumber": 50,
-        "weightGrams": 7250,
-        "caughtAt": "2026-12-14T02:27:00.000Z"
-    },
-    {
-        "name": "Peserta 051",
-        "rodNumber": 51,
-        "weightGrams": 5785,
-        "caughtAt": "2026-12-14T02:30:00.000Z"
-    },
-    {
-        "name": "Peserta 052",
-        "rodNumber": 52,
-        "weightGrams": 6122,
-        "caughtAt": "2026-12-14T02:33:00.000Z"
-    },
-    {
-        "name": "Peserta 053",
-        "rodNumber": 53,
-        "weightGrams": 6459,
-        "caughtAt": "2026-12-14T02:36:00.000Z"
-    },
-    {
-        "name": "Peserta 054",
-        "rodNumber": 54,
-        "weightGrams": 7435,
-        "caughtAt": "2026-12-14T02:39:00.000Z"
-    },
-    {
-        "name": "Peserta 055",
-        "rodNumber": 55,
-        "weightGrams": 7133,
-        "caughtAt": "2026-12-14T02:42:00.000Z"
-    },
-    {
-        "name": "Peserta 056",
-        "rodNumber": 56,
-        "weightGrams": 1269,
-        "caughtAt": "2026-12-14T02:45:00.000Z"
-    },
-    {
-        "name": "Peserta 057",
-        "rodNumber": 57,
-        "weightGrams": 1606,
-        "caughtAt": "2026-12-14T02:48:00.000Z"
-    },
-    {
-        "name": "Peserta 058",
-        "rodNumber": 58,
-        "weightGrams": 1943,
-        "caughtAt": "2026-12-14T02:51:00.000Z"
-    },
-    {
-        "name": "Peserta 059",
-        "rodNumber": 59,
-        "weightGrams": 2280,
-        "caughtAt": "2026-12-14T02:54:00.000Z"
-    },
-    {
-        "name": "Peserta 060",
-        "rodNumber": 60,
-        "weightGrams": 2617,
-        "caughtAt": "2026-12-14T02:57:00.000Z"
-    },
-    {
-        "name": "Peserta 061",
-        "rodNumber": 61,
-        "weightGrams": 2954,
-        "caughtAt": "2026-12-14T03:00:00.000Z"
-    },
-    {
-        "name": "Peserta 062",
-        "rodNumber": 62,
-        "weightGrams": 3291,
-        "caughtAt": "2026-12-14T03:03:00.000Z"
-    },
-    {
-        "name": "Peserta 063",
-        "rodNumber": 63,
-        "weightGrams": 8308,
-        "caughtAt": "2026-12-14T03:06:00.000Z"
-    },
-    {
-        "name": "Peserta 064",
-        "rodNumber": 64,
-        "weightGrams": 3965,
-        "caughtAt": "2026-12-14T03:09:00.000Z"
-    },
-    {
-        "name": "Peserta 065",
-        "rodNumber": 65,
-        "weightGrams": 4302,
-        "caughtAt": "2026-12-14T03:12:00.000Z"
-    },
-    {
-        "name": "Peserta 066",
-        "rodNumber": 66,
-        "weightGrams": 4639,
-        "caughtAt": "2026-12-14T03:15:00.000Z"
-    },
-    {
-        "name": "Peserta 067",
-        "rodNumber": 67,
-        "weightGrams": 4976,
-        "caughtAt": "2026-12-14T03:18:00.000Z"
-    },
-    {
-        "name": "Peserta 068",
-        "rodNumber": 68,
-        "weightGrams": 5313,
-        "caughtAt": "2026-12-14T03:21:00.000Z"
-    },
-    {
-        "name": "Peserta 069",
-        "rodNumber": 69,
-        "weightGrams": 5650,
-        "caughtAt": "2026-12-14T03:24:00.000Z"
-    },
-    {
-        "name": "Peserta 070",
-        "rodNumber": 70,
-        "weightGrams": 5987,
-        "caughtAt": "2026-12-14T03:27:00.000Z"
-    },
-    {
-        "name": "Peserta 071",
-        "rodNumber": 71,
-        "weightGrams": 6324,
-        "caughtAt": "2026-12-14T03:30:00.000Z"
-    },
-    {
-        "name": "Peserta 072",
-        "rodNumber": 72,
-        "weightGrams": 7480,
-        "caughtAt": "2026-12-14T03:33:00.000Z"
-    },
-    {
-        "name": "Peserta 073",
-        "rodNumber": 73,
-        "weightGrams": 6998,
-        "caughtAt": "2026-12-14T03:36:00.000Z"
-    },
-    {
-        "name": "Peserta 074",
-        "rodNumber": 74,
-        "weightGrams": 1134,
-        "caughtAt": "2026-12-14T03:39:00.000Z"
-    },
-    {
-        "name": "Peserta 075",
-        "rodNumber": 75,
-        "weightGrams": 7250,
-        "caughtAt": "2026-12-14T03:42:00.000Z"
-    },
-    {
-        "name": "Peserta 076",
-        "rodNumber": 76,
-        "weightGrams": 1808,
-        "caughtAt": "2026-12-14T03:45:00.000Z"
-    },
-    {
-        "name": "Peserta 077",
-        "rodNumber": 77,
-        "weightGrams": 2145,
-        "caughtAt": "2026-12-14T03:48:00.000Z"
-    },
-    {
-        "name": "Peserta 078",
-        "rodNumber": 78,
-        "weightGrams": 2482,
-        "caughtAt": "2026-12-14T03:51:00.000Z"
-    },
-    {
-        "name": "Peserta 079",
-        "rodNumber": 79,
-        "weightGrams": 2819,
-        "caughtAt": "2026-12-14T03:54:00.000Z"
-    },
-    {
-        "name": "Peserta 080",
-        "rodNumber": 80,
-        "weightGrams": 3156,
-        "caughtAt": "2026-12-14T03:57:00.000Z"
-    },
-    {
-        "name": "Peserta 081",
-        "rodNumber": 81,
-        "weightGrams": 8353,
-        "caughtAt": "2026-12-14T04:00:00.000Z"
-    },
-    {
-        "name": "Peserta 082",
-        "rodNumber": 82,
-        "weightGrams": 3830,
-        "caughtAt": "2026-12-14T04:03:00.000Z"
-    },
-    {
-        "name": "Peserta 083",
-        "rodNumber": 83,
-        "weightGrams": 4167,
-        "caughtAt": "2026-12-14T04:06:00.000Z"
-    },
-    {
-        "name": "Peserta 084",
-        "rodNumber": 84,
-        "weightGrams": 4504,
-        "caughtAt": "2026-12-14T04:09:00.000Z"
-    },
-    {
-        "name": "Peserta 085",
-        "rodNumber": 85,
-        "weightGrams": 4841,
-        "caughtAt": "2026-12-14T04:12:00.000Z"
-    },
-    {
-        "name": "Peserta 086",
-        "rodNumber": 86,
-        "weightGrams": 5178,
-        "caughtAt": "2026-12-14T04:15:00.000Z"
-    },
-    {
-        "name": "Peserta 087",
-        "rodNumber": 87,
-        "weightGrams": 5515,
-        "caughtAt": "2026-12-14T04:18:00.000Z"
-    },
-    {
-        "name": "Peserta 088",
-        "rodNumber": 88,
-        "weightGrams": 5852,
-        "caughtAt": "2026-12-14T04:21:00.000Z"
-    },
-    {
-        "name": "Peserta 089",
-        "rodNumber": 89,
-        "weightGrams": 6189,
-        "caughtAt": "2026-12-14T04:24:00.000Z"
-    },
-    {
-        "name": "Peserta 090",
-        "rodNumber": 90,
-        "weightGrams": 7525,
-        "caughtAt": "2026-12-14T04:27:00.000Z"
-    },
-    {
-        "name": "Peserta 091",
-        "rodNumber": 91,
-        "weightGrams": 6863,
-        "caughtAt": "2026-12-14T04:30:00.000Z"
-    },
-    {
-        "name": "Peserta 092",
-        "rodNumber": 92,
-        "weightGrams": 7200,
-        "caughtAt": "2026-12-14T04:33:00.000Z"
-    },
-    {
-        "name": "Peserta 093",
-        "rodNumber": 93,
-        "weightGrams": 1336,
-        "caughtAt": "2026-12-14T04:36:00.000Z"
-    },
-    {
-        "name": "Peserta 094",
-        "rodNumber": 94,
-        "weightGrams": 1673,
-        "caughtAt": "2026-12-14T04:39:00.000Z"
-    },
-    {
-        "name": "Peserta 095",
-        "rodNumber": 95,
-        "weightGrams": 2010,
-        "caughtAt": "2026-12-14T04:42:00.000Z"
-    },
-    {
-        "name": "Peserta 096",
-        "rodNumber": 96,
-        "weightGrams": 2347,
-        "caughtAt": "2026-12-14T04:45:00.000Z"
-    },
-    {
-        "name": "Peserta 097",
-        "rodNumber": 97,
-        "weightGrams": 2684,
-        "caughtAt": "2026-12-14T04:48:00.000Z"
-    },
-    {
-        "name": "Peserta 098",
-        "rodNumber": 98,
-        "weightGrams": 3021,
-        "caughtAt": "2026-12-14T04:51:00.000Z"
-    },
-    {
-        "name": "Peserta 099",
-        "rodNumber": 99,
-        "weightGrams": 8398,
-        "caughtAt": "2026-12-14T04:54:00.000Z"
-    },
-    {
         "name": "Peserta 100",
         "rodNumber": 100,
         "weightGrams": 7250,
-        "caughtAt": "2026-12-14T04:57:00.000Z"
-    },
-    {
-        "name": "Peserta 001",
-        "rodNumber": 1,
-        "weightGrams": 4032,
-        "caughtAt": "2026-12-14T05:00:00.000Z"
-    },
-    {
-        "name": "Peserta 002",
-        "rodNumber": 2,
-        "weightGrams": 4369,
-        "caughtAt": "2026-12-14T05:03:00.000Z"
-    },
-    {
-        "name": "Peserta 003",
-        "rodNumber": 3,
-        "weightGrams": 4706,
-        "caughtAt": "2026-12-14T05:06:00.000Z"
-    },
-    {
-        "name": "Peserta 004",
-        "rodNumber": 4,
-        "weightGrams": 5043,
-        "caughtAt": "2026-12-14T05:09:00.000Z"
-    },
-    {
-        "name": "Peserta 005",
-        "rodNumber": 5,
-        "weightGrams": 5380,
-        "caughtAt": "2026-12-14T05:12:00.000Z"
-    },
-    {
-        "name": "Peserta 006",
-        "rodNumber": 6,
-        "weightGrams": 5717,
-        "caughtAt": "2026-12-14T05:15:00.000Z"
-    },
-    {
-        "name": "Peserta 007",
-        "rodNumber": 7,
-        "weightGrams": 6054,
-        "caughtAt": "2026-12-14T05:18:00.000Z"
-    },
-    {
-        "name": "Peserta 008",
-        "rodNumber": 8,
-        "weightGrams": 7570,
-        "caughtAt": "2026-12-14T05:21:00.000Z"
-    },
-    {
-        "name": "Peserta 009",
-        "rodNumber": 9,
-        "weightGrams": 6728,
-        "caughtAt": "2026-12-14T05:24:00.000Z"
-    },
-    {
-        "name": "Peserta 010",
-        "rodNumber": 10,
-        "weightGrams": 7065,
-        "caughtAt": "2026-12-14T05:27:00.000Z"
-    },
-    {
-        "name": "Peserta 011",
-        "rodNumber": 11,
-        "weightGrams": 1201,
-        "caughtAt": "2026-12-14T05:30:00.000Z"
-    },
-    {
-        "name": "Peserta 012",
-        "rodNumber": 12,
-        "weightGrams": 1538,
-        "caughtAt": "2026-12-14T05:33:00.000Z"
-    },
-    {
-        "name": "Peserta 013",
-        "rodNumber": 13,
-        "weightGrams": 1875,
-        "caughtAt": "2026-12-14T05:36:00.000Z"
-    },
-    {
-        "name": "Peserta 014",
-        "rodNumber": 14,
-        "weightGrams": 2212,
-        "caughtAt": "2026-12-14T05:39:00.000Z"
-    },
-    {
-        "name": "Peserta 015",
-        "rodNumber": 15,
-        "weightGrams": 2549,
-        "caughtAt": "2026-12-14T05:42:00.000Z"
-    },
-    {
-        "name": "Peserta 016",
-        "rodNumber": 16,
-        "weightGrams": 2886,
-        "caughtAt": "2026-12-14T05:45:00.000Z"
-    },
-    {
-        "name": "Peserta 017",
-        "rodNumber": 17,
-        "weightGrams": 8443,
-        "caughtAt": "2026-12-14T05:48:00.000Z"
-    },
-    {
-        "name": "Peserta 018",
-        "rodNumber": 18,
-        "weightGrams": 3560,
-        "caughtAt": "2026-12-14T05:51:00.000Z"
-    },
-    {
-        "name": "Peserta 019",
-        "rodNumber": 19,
-        "weightGrams": 3897,
-        "caughtAt": "2026-12-14T05:54:00.000Z"
-    },
-    {
-        "name": "Peserta 020",
-        "rodNumber": 20,
-        "weightGrams": 4234,
-        "caughtAt": "2026-12-14T05:57:00.000Z"
-    },
-    {
-        "name": "Peserta 021",
-        "rodNumber": 21,
-        "weightGrams": 4571,
-        "caughtAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-        "name": "Peserta 022",
-        "rodNumber": 22,
-        "weightGrams": 4908,
-        "caughtAt": "2026-12-14T06:03:00.000Z"
-    },
-    {
-        "name": "Peserta 023",
-        "rodNumber": 23,
-        "weightGrams": 5245,
-        "caughtAt": "2026-12-14T06:06:00.000Z"
-    },
-    {
-        "name": "Peserta 024",
-        "rodNumber": 24,
-        "weightGrams": 5582,
-        "caughtAt": "2026-12-14T06:09:00.000Z"
-    },
-    {
-        "name": "Peserta 025",
-        "rodNumber": 25,
-        "weightGrams": 7250,
-        "caughtAt": "2026-12-14T06:12:00.000Z"
-    },
-    {
-        "name": "Peserta 026",
-        "rodNumber": 26,
-        "weightGrams": 7615,
-        "caughtAt": "2026-12-14T06:15:00.000Z"
-    },
-    {
-        "name": "Peserta 027",
-        "rodNumber": 27,
-        "weightGrams": 6593,
-        "caughtAt": "2026-12-14T06:18:00.000Z"
-    },
-    {
-        "name": "Peserta 028",
-        "rodNumber": 28,
-        "weightGrams": 6930,
-        "caughtAt": "2026-12-14T06:21:00.000Z"
-    },
-    {
-        "name": "Peserta 029",
-        "rodNumber": 29,
-        "weightGrams": 1066,
-        "caughtAt": "2026-12-14T06:24:00.000Z"
-    },
-    {
-        "name": "Peserta 030",
-        "rodNumber": 30,
-        "weightGrams": 1403,
-        "caughtAt": "2026-12-14T06:27:00.000Z"
-    },
-    {
-        "name": "Peserta 031",
-        "rodNumber": 31,
-        "weightGrams": 1740,
-        "caughtAt": "2026-12-14T06:30:00.000Z"
-    },
-    {
-        "name": "Peserta 032",
-        "rodNumber": 32,
-        "weightGrams": 2077,
-        "caughtAt": "2026-12-14T06:33:00.000Z"
-    },
-    {
-        "name": "Peserta 033",
-        "rodNumber": 33,
-        "weightGrams": 2414,
-        "caughtAt": "2026-12-14T06:36:00.000Z"
-    },
-    {
-        "name": "Peserta 034",
-        "rodNumber": 34,
-        "weightGrams": 2751,
-        "caughtAt": "2026-12-14T06:39:00.000Z"
-    },
-    {
-        "name": "Peserta 035",
-        "rodNumber": 35,
-        "weightGrams": 8488,
-        "caughtAt": "2026-12-14T06:42:00.000Z"
-    },
-    {
-        "name": "Peserta 036",
-        "rodNumber": 36,
-        "weightGrams": 3425,
-        "caughtAt": "2026-12-14T06:45:00.000Z"
-    },
-    {
-        "name": "Peserta 037",
-        "rodNumber": 37,
-        "weightGrams": 3762,
-        "caughtAt": "2026-12-14T06:48:00.000Z"
-    },
-    {
-        "name": "Peserta 038",
-        "rodNumber": 38,
-        "weightGrams": 4099,
-        "caughtAt": "2026-12-14T06:51:00.000Z"
-    },
-    {
-        "name": "Peserta 039",
-        "rodNumber": 39,
-        "weightGrams": 4436,
-        "caughtAt": "2026-12-14T06:54:00.000Z"
-    },
-    {
-        "name": "Peserta 040",
-        "rodNumber": 40,
-        "weightGrams": 4773,
-        "caughtAt": "2026-12-14T06:57:00.000Z"
-    },
-    {
-        "name": "Peserta 041",
-        "rodNumber": 41,
-        "weightGrams": 5110,
-        "caughtAt": "2026-12-14T07:00:00.000Z"
-    },
-    {
-        "name": "Peserta 042",
-        "rodNumber": 42,
-        "weightGrams": 5447,
-        "caughtAt": "2026-12-14T07:03:00.000Z"
-    },
-    {
-        "name": "Peserta 043",
-        "rodNumber": 43,
-        "weightGrams": 5784,
-        "caughtAt": "2026-12-14T07:06:00.000Z"
-    },
-    {
-        "name": "Peserta 044",
-        "rodNumber": 44,
-        "weightGrams": 7660,
-        "caughtAt": "2026-12-14T07:09:00.000Z"
-    },
-    {
-        "name": "Peserta 045",
-        "rodNumber": 45,
-        "weightGrams": 6458,
-        "caughtAt": "2026-12-14T07:12:00.000Z"
-    },
-    {
-        "name": "Peserta 046",
-        "rodNumber": 46,
-        "weightGrams": 6795,
-        "caughtAt": "2026-12-14T07:15:00.000Z"
-    },
-    {
-        "name": "Peserta 047",
-        "rodNumber": 47,
-        "weightGrams": 7132,
-        "caughtAt": "2026-12-14T07:18:00.000Z"
-    },
-    {
-        "name": "Peserta 048",
-        "rodNumber": 48,
-        "weightGrams": 1268,
-        "caughtAt": "2026-12-14T07:21:00.000Z"
-    },
-    {
-        "name": "Peserta 049",
-        "rodNumber": 49,
-        "weightGrams": 1605,
-        "caughtAt": "2026-12-14T07:24:00.000Z"
-    },
-    {
-        "name": "Peserta 050",
-        "rodNumber": 50,
-        "weightGrams": 7250,
-        "caughtAt": "2026-12-14T07:27:00.000Z"
-    },
-    {
-        "name": "Peserta 051",
-        "rodNumber": 51,
-        "weightGrams": 2279,
-        "caughtAt": "2026-12-14T07:30:00.000Z"
-    },
-    {
-        "name": "Peserta 052",
-        "rodNumber": 52,
-        "weightGrams": 2616,
-        "caughtAt": "2026-12-14T07:33:00.000Z"
-    },
-    {
-        "name": "Peserta 053",
-        "rodNumber": 53,
-        "weightGrams": 8533,
-        "caughtAt": "2026-12-14T07:36:00.000Z"
-    },
-    {
-        "name": "Peserta 054",
-        "rodNumber": 54,
-        "weightGrams": 3290,
-        "caughtAt": "2026-12-14T07:39:00.000Z"
-    },
-    {
-        "name": "Peserta 055",
-        "rodNumber": 55,
-        "weightGrams": 3627,
-        "caughtAt": "2026-12-14T07:42:00.000Z"
-    },
-    {
-        "name": "Peserta 056",
-        "rodNumber": 56,
-        "weightGrams": 3964,
-        "caughtAt": "2026-12-14T07:45:00.000Z"
-    },
-    {
-        "name": "Peserta 057",
-        "rodNumber": 57,
-        "weightGrams": 4301,
-        "caughtAt": "2026-12-14T07:48:00.000Z"
-    },
-    {
-        "name": "Peserta 058",
-        "rodNumber": 58,
-        "weightGrams": 4638,
-        "caughtAt": "2026-12-14T07:51:00.000Z"
-    },
-    {
-        "name": "Peserta 059",
-        "rodNumber": 59,
-        "weightGrams": 4975,
-        "caughtAt": "2026-12-14T07:54:00.000Z"
-    },
-    {
-        "name": "Peserta 060",
-        "rodNumber": 60,
-        "weightGrams": 5312,
-        "caughtAt": "2026-12-14T07:57:00.000Z"
-    },
-    {
-        "name": "Peserta 061",
-        "rodNumber": 61,
-        "weightGrams": 5649,
-        "caughtAt": "2026-12-14T08:00:00.000Z"
-    },
-    {
-        "name": "Peserta 062",
-        "rodNumber": 62,
-        "weightGrams": 7705,
-        "caughtAt": "2026-12-14T08:03:00.000Z"
-    },
-    {
-        "name": "Peserta 063",
-        "rodNumber": 63,
-        "weightGrams": 6323,
-        "caughtAt": "2026-12-14T08:06:00.000Z"
-    },
-    {
-        "name": "Peserta 064",
-        "rodNumber": 64,
-        "weightGrams": 6660,
-        "caughtAt": "2026-12-14T08:09:00.000Z"
-    },
-    {
-        "name": "Peserta 065",
-        "rodNumber": 65,
-        "weightGrams": 6997,
-        "caughtAt": "2026-12-14T08:12:00.000Z"
-    },
-    {
-        "name": "Peserta 066",
-        "rodNumber": 66,
-        "weightGrams": 1133,
-        "caughtAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-        "name": "Peserta 067",
-        "rodNumber": 67,
-        "weightGrams": 1470,
-        "caughtAt": "2026-12-14T08:18:00.000Z"
-    },
-    {
-        "name": "Peserta 068",
-        "rodNumber": 68,
-        "weightGrams": 1807,
-        "caughtAt": "2026-12-14T08:21:00.000Z"
-    },
-    {
-        "name": "Peserta 069",
-        "rodNumber": 69,
-        "weightGrams": 2144,
-        "caughtAt": "2026-12-14T08:24:00.000Z"
-    },
-    {
-        "name": "Peserta 070",
-        "rodNumber": 70,
-        "weightGrams": 2481,
-        "caughtAt": "2026-12-14T08:27:00.000Z"
-    },
-    {
-        "name": "Peserta 071",
-        "rodNumber": 71,
-        "weightGrams": 8578,
-        "caughtAt": "2026-12-14T08:30:00.000Z"
-    },
-    {
-        "name": "Peserta 072",
-        "rodNumber": 72,
-        "weightGrams": 3155,
-        "caughtAt": "2026-12-14T08:33:00.000Z"
-    },
-    {
-        "name": "Peserta 073",
-        "rodNumber": 73,
-        "weightGrams": 3492,
-        "caughtAt": "2026-12-14T08:36:00.000Z"
-    },
-    {
-        "name": "Peserta 074",
-        "rodNumber": 74,
-        "weightGrams": 3829,
-        "caughtAt": "2026-12-14T08:39:00.000Z"
+        "caughtAt": "2026-12-14T09:57:00.000Z"
     },
     {
         "name": "Peserta 075",
@@ -1050,52 +12,46 @@
         "caughtAt": "2026-12-14T08:42:00.000Z"
     },
     {
-        "name": "Peserta 076",
-        "rodNumber": 76,
-        "weightGrams": 4503,
-        "caughtAt": "2026-12-14T08:45:00.000Z"
+        "name": "Peserta 050",
+        "rodNumber": 50,
+        "weightGrams": 7250,
+        "caughtAt": "2026-12-14T07:27:00.000Z"
     },
     {
-        "name": "Peserta 077",
-        "rodNumber": 77,
-        "weightGrams": 4840,
-        "caughtAt": "2026-12-14T08:48:00.000Z"
+        "name": "Peserta 025",
+        "rodNumber": 25,
+        "weightGrams": 7250,
+        "caughtAt": "2026-12-14T06:12:00.000Z"
     },
     {
-        "name": "Peserta 078",
-        "rodNumber": 78,
-        "weightGrams": 5177,
-        "caughtAt": "2026-12-14T08:51:00.000Z"
+        "name": "Peserta 100",
+        "rodNumber": 100,
+        "weightGrams": 7250,
+        "caughtAt": "2026-12-14T04:57:00.000Z"
     },
     {
-        "name": "Peserta 079",
-        "rodNumber": 79,
-        "weightGrams": 5514,
-        "caughtAt": "2026-12-14T08:54:00.000Z"
+        "name": "Peserta 075",
+        "rodNumber": 75,
+        "weightGrams": 7250,
+        "caughtAt": "2026-12-14T03:42:00.000Z"
     },
     {
-        "name": "Peserta 080",
-        "rodNumber": 80,
-        "weightGrams": 7750,
-        "caughtAt": "2026-12-14T08:57:00.000Z"
+        "name": "Peserta 050",
+        "rodNumber": 50,
+        "weightGrams": 7250,
+        "caughtAt": "2026-12-14T02:27:00.000Z"
     },
     {
-        "name": "Peserta 081",
-        "rodNumber": 81,
-        "weightGrams": 6188,
-        "caughtAt": "2026-12-14T09:00:00.000Z"
+        "name": "Peserta 025",
+        "rodNumber": 25,
+        "weightGrams": 7250,
+        "caughtAt": "2026-12-14T01:12:00.000Z"
     },
     {
-        "name": "Peserta 082",
-        "rodNumber": 82,
-        "weightGrams": 6525,
-        "caughtAt": "2026-12-14T09:03:00.000Z"
-    },
-    {
-        "name": "Peserta 083",
-        "rodNumber": 83,
-        "weightGrams": 6862,
-        "caughtAt": "2026-12-14T09:06:00.000Z"
+        "name": "Peserta 092",
+        "rodNumber": 92,
+        "weightGrams": 7200,
+        "caughtAt": "2026-12-14T04:33:00.000Z"
     },
     {
         "name": "Peserta 084",
@@ -1104,88 +60,160 @@
         "caughtAt": "2026-12-14T09:09:00.000Z"
     },
     {
-        "name": "Peserta 085",
-        "rodNumber": 85,
-        "weightGrams": 1335,
-        "caughtAt": "2026-12-14T09:12:00.000Z"
+        "name": "Peserta 055",
+        "rodNumber": 55,
+        "weightGrams": 7133,
+        "caughtAt": "2026-12-14T02:42:00.000Z"
     },
     {
-        "name": "Peserta 086",
-        "rodNumber": 86,
-        "weightGrams": 1672,
-        "caughtAt": "2026-12-14T09:15:00.000Z"
+        "name": "Peserta 047",
+        "rodNumber": 47,
+        "weightGrams": 7132,
+        "caughtAt": "2026-12-14T07:18:00.000Z"
     },
     {
-        "name": "Peserta 087",
-        "rodNumber": 87,
-        "weightGrams": 2009,
-        "caughtAt": "2026-12-14T09:18:00.000Z"
+        "name": "Peserta 010",
+        "rodNumber": 10,
+        "weightGrams": 7065,
+        "caughtAt": "2026-12-14T05:27:00.000Z"
     },
     {
-        "name": "Peserta 088",
-        "rodNumber": 88,
-        "weightGrams": 2346,
-        "caughtAt": "2026-12-14T09:21:00.000Z"
+        "name": "Peserta 073",
+        "rodNumber": 73,
+        "weightGrams": 6998,
+        "caughtAt": "2026-12-14T03:36:00.000Z"
     },
     {
-        "name": "Peserta 089",
-        "rodNumber": 89,
-        "weightGrams": 8623,
-        "caughtAt": "2026-12-14T09:24:00.000Z"
+        "name": "Peserta 065",
+        "rodNumber": 65,
+        "weightGrams": 6997,
+        "caughtAt": "2026-12-14T08:12:00.000Z"
     },
     {
-        "name": "Peserta 090",
-        "rodNumber": 90,
-        "weightGrams": 3020,
-        "caughtAt": "2026-12-14T09:27:00.000Z"
+        "name": "Peserta 028",
+        "rodNumber": 28,
+        "weightGrams": 6930,
+        "caughtAt": "2026-12-14T06:21:00.000Z"
     },
     {
         "name": "Peserta 091",
         "rodNumber": 91,
-        "weightGrams": 3357,
-        "caughtAt": "2026-12-14T09:30:00.000Z"
+        "weightGrams": 6863,
+        "caughtAt": "2026-12-14T04:30:00.000Z"
     },
     {
-        "name": "Peserta 092",
-        "rodNumber": 92,
-        "weightGrams": 3694,
-        "caughtAt": "2026-12-14T09:33:00.000Z"
+        "name": "Peserta 083",
+        "rodNumber": 83,
+        "weightGrams": 6862,
+        "caughtAt": "2026-12-14T09:06:00.000Z"
     },
     {
-        "name": "Peserta 093",
-        "rodNumber": 93,
-        "weightGrams": 4031,
-        "caughtAt": "2026-12-14T09:36:00.000Z"
+        "name": "Peserta 046",
+        "rodNumber": 46,
+        "weightGrams": 6795,
+        "caughtAt": "2026-12-14T07:15:00.000Z"
     },
     {
-        "name": "Peserta 094",
-        "rodNumber": 94,
-        "weightGrams": 4368,
-        "caughtAt": "2026-12-14T09:39:00.000Z"
+        "name": "Peserta 017",
+        "rodNumber": 17,
+        "weightGrams": 6729,
+        "caughtAt": "2026-12-14T00:48:00.000Z"
     },
     {
-        "name": "Peserta 095",
-        "rodNumber": 95,
-        "weightGrams": 4705,
-        "caughtAt": "2026-12-14T09:42:00.000Z"
+        "name": "Peserta 009",
+        "rodNumber": 9,
+        "weightGrams": 6728,
+        "caughtAt": "2026-12-14T05:24:00.000Z"
     },
     {
-        "name": "Peserta 096",
-        "rodNumber": 96,
-        "weightGrams": 5042,
-        "caughtAt": "2026-12-14T09:45:00.000Z"
+        "name": "Peserta 064",
+        "rodNumber": 64,
+        "weightGrams": 6660,
+        "caughtAt": "2026-12-14T08:09:00.000Z"
     },
     {
-        "name": "Peserta 097",
-        "rodNumber": 97,
-        "weightGrams": 5379,
-        "caughtAt": "2026-12-14T09:48:00.000Z"
+        "name": "Peserta 035",
+        "rodNumber": 35,
+        "weightGrams": 6594,
+        "caughtAt": "2026-12-14T01:42:00.000Z"
     },
     {
-        "name": "Peserta 098",
-        "rodNumber": 98,
-        "weightGrams": 7795,
-        "caughtAt": "2026-12-14T09:51:00.000Z"
+        "name": "Peserta 027",
+        "rodNumber": 27,
+        "weightGrams": 6593,
+        "caughtAt": "2026-12-14T06:18:00.000Z"
+    },
+    {
+        "name": "Peserta 082",
+        "rodNumber": 82,
+        "weightGrams": 6525,
+        "caughtAt": "2026-12-14T09:03:00.000Z"
+    },
+    {
+        "name": "Peserta 053",
+        "rodNumber": 53,
+        "weightGrams": 6459,
+        "caughtAt": "2026-12-14T02:36:00.000Z"
+    },
+    {
+        "name": "Peserta 045",
+        "rodNumber": 45,
+        "weightGrams": 6458,
+        "caughtAt": "2026-12-14T07:12:00.000Z"
+    },
+    {
+        "name": "Peserta 016",
+        "rodNumber": 16,
+        "weightGrams": 6392,
+        "caughtAt": "2026-12-14T00:45:00.000Z"
+    },
+    {
+        "name": "Peserta 071",
+        "rodNumber": 71,
+        "weightGrams": 6324,
+        "caughtAt": "2026-12-14T03:30:00.000Z"
+    },
+    {
+        "name": "Peserta 063",
+        "rodNumber": 63,
+        "weightGrams": 6323,
+        "caughtAt": "2026-12-14T08:06:00.000Z"
+    },
+    {
+        "name": "Peserta 034",
+        "rodNumber": 34,
+        "weightGrams": 6257,
+        "caughtAt": "2026-12-14T01:39:00.000Z"
+    },
+    {
+        "name": "Peserta 089",
+        "rodNumber": 89,
+        "weightGrams": 6189,
+        "caughtAt": "2026-12-14T04:24:00.000Z"
+    },
+    {
+        "name": "Peserta 081",
+        "rodNumber": 81,
+        "weightGrams": 6188,
+        "caughtAt": "2026-12-14T09:00:00.000Z"
+    },
+    {
+        "name": "Peserta 052",
+        "rodNumber": 52,
+        "weightGrams": 6122,
+        "caughtAt": "2026-12-14T02:33:00.000Z"
+    },
+    {
+        "name": "Peserta 015",
+        "rodNumber": 15,
+        "weightGrams": 6055,
+        "caughtAt": "2026-12-14T00:42:00.000Z"
+    },
+    {
+        "name": "Peserta 007",
+        "rodNumber": 7,
+        "weightGrams": 6054,
+        "caughtAt": "2026-12-14T05:18:00.000Z"
     },
     {
         "name": "Peserta 099",
@@ -1194,9 +222,441 @@
         "caughtAt": "2026-12-14T09:54:00.000Z"
     },
     {
-        "name": "Peserta 100",
-        "rodNumber": 100,
-        "weightGrams": 7250,
-        "caughtAt": "2026-12-14T09:57:00.000Z"
+        "name": "Peserta 070",
+        "rodNumber": 70,
+        "weightGrams": 5987,
+        "caughtAt": "2026-12-14T03:27:00.000Z"
+    },
+    {
+        "name": "Peserta 033",
+        "rodNumber": 33,
+        "weightGrams": 5920,
+        "caughtAt": "2026-12-14T01:36:00.000Z"
+    },
+    {
+        "name": "Peserta 088",
+        "rodNumber": 88,
+        "weightGrams": 5852,
+        "caughtAt": "2026-12-14T04:21:00.000Z"
+    },
+    {
+        "name": "Peserta 051",
+        "rodNumber": 51,
+        "weightGrams": 5785,
+        "caughtAt": "2026-12-14T02:30:00.000Z"
+    },
+    {
+        "name": "Peserta 043",
+        "rodNumber": 43,
+        "weightGrams": 5784,
+        "caughtAt": "2026-12-14T07:06:00.000Z"
+    },
+    {
+        "name": "Peserta 014",
+        "rodNumber": 14,
+        "weightGrams": 5718,
+        "caughtAt": "2026-12-14T00:39:00.000Z"
+    },
+    {
+        "name": "Peserta 006",
+        "rodNumber": 6,
+        "weightGrams": 5717,
+        "caughtAt": "2026-12-14T05:15:00.000Z"
+    },
+    {
+        "name": "Peserta 069",
+        "rodNumber": 69,
+        "weightGrams": 5650,
+        "caughtAt": "2026-12-14T03:24:00.000Z"
+    },
+    {
+        "name": "Peserta 061",
+        "rodNumber": 61,
+        "weightGrams": 5649,
+        "caughtAt": "2026-12-14T08:00:00.000Z"
+    },
+    {
+        "name": "Peserta 032",
+        "rodNumber": 32,
+        "weightGrams": 5583,
+        "caughtAt": "2026-12-14T01:33:00.000Z"
+    },
+    {
+        "name": "Peserta 024",
+        "rodNumber": 24,
+        "weightGrams": 5582,
+        "caughtAt": "2026-12-14T06:09:00.000Z"
+    },
+    {
+        "name": "Peserta 087",
+        "rodNumber": 87,
+        "weightGrams": 5515,
+        "caughtAt": "2026-12-14T04:18:00.000Z"
+    },
+    {
+        "name": "Peserta 079",
+        "rodNumber": 79,
+        "weightGrams": 5514,
+        "caughtAt": "2026-12-14T08:54:00.000Z"
+    },
+    {
+        "name": "Peserta 042",
+        "rodNumber": 42,
+        "weightGrams": 5447,
+        "caughtAt": "2026-12-14T07:03:00.000Z"
+    },
+    {
+        "name": "Peserta 013",
+        "rodNumber": 13,
+        "weightGrams": 5381,
+        "caughtAt": "2026-12-14T00:36:00.000Z"
+    },
+    {
+        "name": "Peserta 005",
+        "rodNumber": 5,
+        "weightGrams": 5380,
+        "caughtAt": "2026-12-14T05:12:00.000Z"
+    },
+    {
+        "name": "Peserta 097",
+        "rodNumber": 97,
+        "weightGrams": 5379,
+        "caughtAt": "2026-12-14T09:48:00.000Z"
+    },
+    {
+        "name": "Peserta 068",
+        "rodNumber": 68,
+        "weightGrams": 5313,
+        "caughtAt": "2026-12-14T03:21:00.000Z"
+    },
+    {
+        "name": "Peserta 060",
+        "rodNumber": 60,
+        "weightGrams": 5312,
+        "caughtAt": "2026-12-14T07:57:00.000Z"
+    },
+    {
+        "name": "Peserta 031",
+        "rodNumber": 31,
+        "weightGrams": 5246,
+        "caughtAt": "2026-12-14T01:30:00.000Z"
+    },
+    {
+        "name": "Peserta 023",
+        "rodNumber": 23,
+        "weightGrams": 5245,
+        "caughtAt": "2026-12-14T06:06:00.000Z"
+    },
+    {
+        "name": "Peserta 086",
+        "rodNumber": 86,
+        "weightGrams": 5178,
+        "caughtAt": "2026-12-14T04:15:00.000Z"
+    },
+    {
+        "name": "Peserta 078",
+        "rodNumber": 78,
+        "weightGrams": 5177,
+        "caughtAt": "2026-12-14T08:51:00.000Z"
+    },
+    {
+        "name": "Peserta 049",
+        "rodNumber": 49,
+        "weightGrams": 5111,
+        "caughtAt": "2026-12-14T02:24:00.000Z"
+    },
+    {
+        "name": "Peserta 041",
+        "rodNumber": 41,
+        "weightGrams": 5110,
+        "caughtAt": "2026-12-14T07:00:00.000Z"
+    },
+    {
+        "name": "Peserta 012",
+        "rodNumber": 12,
+        "weightGrams": 5044,
+        "caughtAt": "2026-12-14T00:33:00.000Z"
+    },
+    {
+        "name": "Peserta 004",
+        "rodNumber": 4,
+        "weightGrams": 5043,
+        "caughtAt": "2026-12-14T05:09:00.000Z"
+    },
+    {
+        "name": "Peserta 096",
+        "rodNumber": 96,
+        "weightGrams": 5042,
+        "caughtAt": "2026-12-14T09:45:00.000Z"
+    },
+    {
+        "name": "Peserta 067",
+        "rodNumber": 67,
+        "weightGrams": 4976,
+        "caughtAt": "2026-12-14T03:18:00.000Z"
+    },
+    {
+        "name": "Peserta 059",
+        "rodNumber": 59,
+        "weightGrams": 4975,
+        "caughtAt": "2026-12-14T07:54:00.000Z"
+    },
+    {
+        "name": "Peserta 030",
+        "rodNumber": 30,
+        "weightGrams": 4909,
+        "caughtAt": "2026-12-14T01:27:00.000Z"
+    },
+    {
+        "name": "Peserta 022",
+        "rodNumber": 22,
+        "weightGrams": 4908,
+        "caughtAt": "2026-12-14T06:03:00.000Z"
+    },
+    {
+        "name": "Peserta 085",
+        "rodNumber": 85,
+        "weightGrams": 4841,
+        "caughtAt": "2026-12-14T04:12:00.000Z"
+    },
+    {
+        "name": "Peserta 077",
+        "rodNumber": 77,
+        "weightGrams": 4840,
+        "caughtAt": "2026-12-14T08:48:00.000Z"
+    },
+    {
+        "name": "Peserta 048",
+        "rodNumber": 48,
+        "weightGrams": 4774,
+        "caughtAt": "2026-12-14T02:21:00.000Z"
+    },
+    {
+        "name": "Peserta 040",
+        "rodNumber": 40,
+        "weightGrams": 4773,
+        "caughtAt": "2026-12-14T06:57:00.000Z"
+    },
+    {
+        "name": "Peserta 011",
+        "rodNumber": 11,
+        "weightGrams": 4707,
+        "caughtAt": "2026-12-14T00:30:00.000Z"
+    },
+    {
+        "name": "Peserta 003",
+        "rodNumber": 3,
+        "weightGrams": 4706,
+        "caughtAt": "2026-12-14T05:06:00.000Z"
+    },
+    {
+        "name": "Peserta 095",
+        "rodNumber": 95,
+        "weightGrams": 4705,
+        "caughtAt": "2026-12-14T09:42:00.000Z"
+    },
+    {
+        "name": "Peserta 066",
+        "rodNumber": 66,
+        "weightGrams": 4639,
+        "caughtAt": "2026-12-14T03:15:00.000Z"
+    },
+    {
+        "name": "Peserta 058",
+        "rodNumber": 58,
+        "weightGrams": 4638,
+        "caughtAt": "2026-12-14T07:51:00.000Z"
+    },
+    {
+        "name": "Peserta 029",
+        "rodNumber": 29,
+        "weightGrams": 4572,
+        "caughtAt": "2026-12-14T01:24:00.000Z"
+    },
+    {
+        "name": "Peserta 021",
+        "rodNumber": 21,
+        "weightGrams": 4571,
+        "caughtAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+        "name": "Peserta 084",
+        "rodNumber": 84,
+        "weightGrams": 4504,
+        "caughtAt": "2026-12-14T04:09:00.000Z"
+    },
+    {
+        "name": "Peserta 076",
+        "rodNumber": 76,
+        "weightGrams": 4503,
+        "caughtAt": "2026-12-14T08:45:00.000Z"
+    },
+    {
+        "name": "Peserta 047",
+        "rodNumber": 47,
+        "weightGrams": 4437,
+        "caughtAt": "2026-12-14T02:18:00.000Z"
+    },
+    {
+        "name": "Peserta 039",
+        "rodNumber": 39,
+        "weightGrams": 4436,
+        "caughtAt": "2026-12-14T06:54:00.000Z"
+    },
+    {
+        "name": "Peserta 010",
+        "rodNumber": 10,
+        "weightGrams": 4370,
+        "caughtAt": "2026-12-14T00:27:00.000Z"
+    },
+    {
+        "name": "Peserta 002",
+        "rodNumber": 2,
+        "weightGrams": 4369,
+        "caughtAt": "2026-12-14T05:03:00.000Z"
+    },
+    {
+        "name": "Peserta 094",
+        "rodNumber": 94,
+        "weightGrams": 4368,
+        "caughtAt": "2026-12-14T09:39:00.000Z"
+    },
+    {
+        "name": "Peserta 065",
+        "rodNumber": 65,
+        "weightGrams": 4302,
+        "caughtAt": "2026-12-14T03:12:00.000Z"
+    },
+    {
+        "name": "Peserta 057",
+        "rodNumber": 57,
+        "weightGrams": 4301,
+        "caughtAt": "2026-12-14T07:48:00.000Z"
+    },
+    {
+        "name": "Peserta 028",
+        "rodNumber": 28,
+        "weightGrams": 4235,
+        "caughtAt": "2026-12-14T01:21:00.000Z"
+    },
+    {
+        "name": "Peserta 020",
+        "rodNumber": 20,
+        "weightGrams": 4234,
+        "caughtAt": "2026-12-14T05:57:00.000Z"
+    },
+    {
+        "name": "Peserta 083",
+        "rodNumber": 83,
+        "weightGrams": 4167,
+        "caughtAt": "2026-12-14T04:06:00.000Z"
+    },
+    {
+        "name": "Peserta 046",
+        "rodNumber": 46,
+        "weightGrams": 4100,
+        "caughtAt": "2026-12-14T02:15:00.000Z"
+    },
+    {
+        "name": "Peserta 038",
+        "rodNumber": 38,
+        "weightGrams": 4099,
+        "caughtAt": "2026-12-14T06:51:00.000Z"
+    },
+    {
+        "name": "Peserta 001",
+        "rodNumber": 1,
+        "weightGrams": 4032,
+        "caughtAt": "2026-12-14T05:00:00.000Z"
+    },
+    {
+        "name": "Peserta 093",
+        "rodNumber": 93,
+        "weightGrams": 4031,
+        "caughtAt": "2026-12-14T09:36:00.000Z"
+    },
+    {
+        "name": "Peserta 064",
+        "rodNumber": 64,
+        "weightGrams": 3965,
+        "caughtAt": "2026-12-14T03:09:00.000Z"
+    },
+    {
+        "name": "Peserta 056",
+        "rodNumber": 56,
+        "weightGrams": 3964,
+        "caughtAt": "2026-12-14T07:45:00.000Z"
+    },
+    {
+        "name": "Peserta 019",
+        "rodNumber": 19,
+        "weightGrams": 3897,
+        "caughtAt": "2026-12-14T05:54:00.000Z"
+    },
+    {
+        "name": "Peserta 082",
+        "rodNumber": 82,
+        "weightGrams": 3830,
+        "caughtAt": "2026-12-14T04:03:00.000Z"
+    },
+    {
+        "name": "Peserta 074",
+        "rodNumber": 74,
+        "weightGrams": 3829,
+        "caughtAt": "2026-12-14T08:39:00.000Z"
+    },
+    {
+        "name": "Peserta 037",
+        "rodNumber": 37,
+        "weightGrams": 3762,
+        "caughtAt": "2026-12-14T06:48:00.000Z"
+    },
+    {
+        "name": "Peserta 008",
+        "rodNumber": 8,
+        "weightGrams": 3696,
+        "caughtAt": "2026-12-14T00:21:00.000Z"
+    },
+    {
+        "name": "Peserta 092",
+        "rodNumber": 92,
+        "weightGrams": 3694,
+        "caughtAt": "2026-12-14T09:33:00.000Z"
+    },
+    {
+        "name": "Peserta 055",
+        "rodNumber": 55,
+        "weightGrams": 3627,
+        "caughtAt": "2026-12-14T07:42:00.000Z"
+    },
+    {
+        "name": "Peserta 026",
+        "rodNumber": 26,
+        "weightGrams": 3561,
+        "caughtAt": "2026-12-14T01:15:00.000Z"
+    },
+    {
+        "name": "Peserta 018",
+        "rodNumber": 18,
+        "weightGrams": 3560,
+        "caughtAt": "2026-12-14T05:51:00.000Z"
+    },
+    {
+        "name": "Peserta 073",
+        "rodNumber": 73,
+        "weightGrams": 3492,
+        "caughtAt": "2026-12-14T08:36:00.000Z"
+    },
+    {
+        "name": "Peserta 044",
+        "rodNumber": 44,
+        "weightGrams": 3426,
+        "caughtAt": "2026-12-14T02:09:00.000Z"
+    },
+    {
+        "name": "Peserta 036",
+        "rodNumber": 36,
+        "weightGrams": 3425,
+        "caughtAt": "2026-12-14T06:45:00.000Z"
     }
 ]
