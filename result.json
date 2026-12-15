@@ -18,10 +18,34 @@
         "caughtAt": "2026-12-15T13:42:00.000Z"
     },
     {
+        "name": "kimi",
+        "rodNumber": 398,
+        "weightGrams": 2822,
+        "caughtAt": "2026-12-15T14:08:00.000Z"
+    },
+    {
+        "name": "zena",
+        "rodNumber": 480,
+        "weightGrams": 2818,
+        "caughtAt": "2026-12-15T14:30:00.000Z"
+    },
+    {
+        "name": "zarul",
+        "rodNumber": 323,
+        "weightGrams": 2816,
+        "caughtAt": "2026-12-15T14:03:00.000Z"
+    },
+    {
         "name": "mat kim",
         "rodNumber": 126,
         "weightGrams": 2814,
         "caughtAt": "2026-12-15T13:35:00.000Z"
+    },
+    {
+        "name": "isang",
+        "rodNumber": 207,
+        "weightGrams": 2808,
+        "caughtAt": "2026-12-15T14:21:00.000Z"
     },
     {
         "name": "Bulat Keli",
@@ -34,6 +58,48 @@
         "rodNumber": 327,
         "weightGrams": 2804,
         "caughtAt": "2026-12-15T13:48:00.000Z"
+    },
+    {
+        "name": "ammar razin",
+        "rodNumber": 654,
+        "weightGrams": 2796,
+        "caughtAt": "2026-12-15T14:03:00.000Z"
+    },
+    {
+        "name": "Epi",
+        "rodNumber": 727,
+        "weightGrams": 2795,
+        "caughtAt": "2026-12-15T14:05:00.000Z"
+    },
+    {
+        "name": "Man",
+        "rodNumber": 720,
+        "weightGrams": 2795,
+        "caughtAt": "2026-12-15T14:10:00.000Z"
+    },
+    {
+        "name": "Man",
+        "rodNumber": 721,
+        "weightGrams": 2795,
+        "caughtAt": "2026-12-15T14:14:00.000Z"
+    },
+    {
+        "name": "Epi",
+        "rodNumber": 726,
+        "weightGrams": 2795,
+        "caughtAt": "2026-12-15T14:18:00.000Z"
+    },
+    {
+        "name": "Man",
+        "rodNumber": 718,
+        "weightGrams": 2790,
+        "caughtAt": "2026-12-15T14:05:00.000Z"
+    },
+    {
+        "name": "Epi",
+        "rodNumber": 726,
+        "weightGrams": 2780,
+        "caughtAt": "2026-12-15T14:05:00.000Z"
     },
     {
         "name": "pejuang",
@@ -60,6 +126,24 @@
         "caughtAt": "2026-12-15T13:53:00.000Z"
     },
     {
+        "name": "joe",
+        "rodNumber": 265,
+        "weightGrams": 2756,
+        "caughtAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+        "name": "zarul",
+        "rodNumber": 324,
+        "weightGrams": 2746,
+        "caughtAt": "2026-12-15T14:32:00.000Z"
+    },
+    {
+        "name": "mii",
+        "rodNumber": 339,
+        "weightGrams": 2744,
+        "caughtAt": "2026-12-15T14:24:00.000Z"
+    },
+    {
         "name": "awang binja",
         "rodNumber": 110,
         "weightGrams": 2726,
@@ -72,10 +156,40 @@
         "caughtAt": "2026-12-15T13:49:00.000Z"
     },
     {
+        "name": "Aliff",
+        "rodNumber": 246,
+        "weightGrams": 2712,
+        "caughtAt": "2026-12-15T14:35:00.000Z"
+    },
+    {
         "name": "hanif polis",
         "rodNumber": 64,
         "weightGrams": 2710,
         "caughtAt": "2026-12-15T13:48:00.000Z"
+    },
+    {
+        "name": "Man",
+        "rodNumber": 722,
+        "weightGrams": 2710,
+        "caughtAt": "2026-12-15T14:10:00.000Z"
+    },
+    {
+        "name": "alif",
+        "rodNumber": 261,
+        "weightGrams": 2704,
+        "caughtAt": "2026-12-15T14:32:00.000Z"
+    },
+    {
+        "name": "joee",
+        "rodNumber": 510,
+        "weightGrams": 2700,
+        "caughtAt": "2026-12-15T14:14:00.000Z"
+    },
+    {
+        "name": "zakim",
+        "rodNumber": 305,
+        "weightGrams": 2696,
+        "caughtAt": "2026-12-15T14:01:00.000Z"
     },
     {
         "name": "Dikwan",
@@ -84,16 +198,40 @@
         "caughtAt": "2026-12-15T13:40:00.000Z"
     },
     {
+        "name": "muhd zulkifli",
+        "rodNumber": 212,
+        "weightGrams": 2690,
+        "caughtAt": "2026-12-15T14:13:00.000Z"
+    },
+    {
         "name": "dik wan",
         "rodNumber": 104,
         "weightGrams": 2684,
         "caughtAt": "2026-12-15T13:47:00.000Z"
     },
     {
+        "name": "zena",
+        "rodNumber": 480,
+        "weightGrams": 2680,
+        "caughtAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
         "name": "along",
         "rodNumber": 309,
         "weightGrams": 2658,
         "caughtAt": "2026-12-15T13:34:00.000Z"
+    },
+    {
+        "name": "joee",
+        "rodNumber": 509,
+        "weightGrams": 2624,
+        "caughtAt": "2026-12-15T13:44:00.000Z"
+    },
+    {
+        "name": "Eli",
+        "rodNumber": 244,
+        "weightGrams": 2608,
+        "caughtAt": "2026-12-15T13:58:00.000Z"
     },
     {
         "name": "isang",
@@ -108,10 +246,28 @@
         "caughtAt": "2026-12-15T13:39:00.000Z"
     },
     {
+        "name": "nasir",
+        "rodNumber": 422,
+        "weightGrams": 2600,
+        "caughtAt": "2026-12-15T13:56:00.000Z"
+    },
+    {
+        "name": "pok rosid",
+        "rodNumber": 297,
+        "weightGrams": 2596,
+        "caughtAt": "2026-12-15T14:08:00.000Z"
+    },
+    {
         "name": "mrss201",
         "rodNumber": 102,
         "weightGrams": 2588,
         "caughtAt": "2026-12-15T14:04:00.000Z"
+    },
+    {
+        "name": "nasir",
+        "rodNumber": 423,
+        "weightGrams": 2584,
+        "caughtAt": "2026-12-15T13:50:00.000Z"
     },
     {
         "name": "Mie Rajawali",
@@ -120,16 +276,58 @@
         "caughtAt": "2026-12-15T13:40:00.000Z"
     },
     {
+        "name": "kimi",
+        "rodNumber": 57,
+        "weightGrams": 2576,
+        "caughtAt": "2026-12-15T14:08:00.000Z"
+    },
+    {
+        "name": "Luqman",
+        "rodNumber": 677,
+        "weightGrams": 2566,
+        "caughtAt": "2026-12-15T14:17:00.000Z"
+    },
+    {
         "name": "rube",
         "rodNumber": 87,
         "weightGrams": 2546,
         "caughtAt": "2026-12-15T13:38:00.000Z"
     },
     {
+        "name": "Kojek66",
+        "rodNumber": 680,
+        "weightGrams": 2546,
+        "caughtAt": "2026-12-15T14:07:00.000Z"
+    },
+    {
+        "name": "adi",
+        "rodNumber": 567,
+        "weightGrams": 2542,
+        "caughtAt": "2026-12-15T14:07:00.000Z"
+    },
+    {
         "name": "suak",
         "rodNumber": 177,
         "weightGrams": 2522,
         "caughtAt": "2026-12-15T13:49:00.000Z"
+    },
+    {
+        "name": "nasir",
+        "rodNumber": 423,
+        "weightGrams": 2520,
+        "caughtAt": "2026-12-15T13:50:00.000Z"
+    },
+    {
+        "name": "Fendi",
+        "rodNumber": 249,
+        "weightGrams": 2518,
+        "caughtAt": "2026-12-15T14:26:00.000Z"
+    },
+    {
+        "name": "pokdi",
+        "rodNumber": 289,
+        "weightGrams": 2516,
+        "caughtAt": "2026-12-15T14:19:00.000Z"
     },
     {
         "name": "amir binja",
@@ -150,10 +348,34 @@
         "caughtAt": "2026-12-15T13:55:00.000Z"
     },
     {
+        "name": "mii",
+        "rodNumber": 339,
+        "weightGrams": 2506,
+        "caughtAt": "2026-12-15T14:10:00.000Z"
+    },
+    {
+        "name": "QEBA",
+        "rodNumber": 714,
+        "weightGrams": 2504,
+        "caughtAt": "2026-12-15T14:13:00.000Z"
+    },
+    {
         "name": "kak nor",
         "rodNumber": 725,
         "weightGrams": 2494,
         "caughtAt": "2026-12-15T13:46:00.000Z"
+    },
+    {
+        "name": "Luqman",
+        "rodNumber": 678,
+        "weightGrams": 2484,
+        "caughtAt": "2026-12-15T14:08:00.000Z"
+    },
+    {
+        "name": "Kecek 94 Blasting",
+        "rodNumber": 574,
+        "weightGrams": 2472,
+        "caughtAt": "2026-12-15T14:05:00.000Z"
     },
     {
         "name": "Adam Yaya",
@@ -168,6 +390,36 @@
         "caughtAt": "2026-12-15T13:44:00.000Z"
     },
     {
+        "name": "Kecek 94 Blasting",
+        "rodNumber": 575,
+        "weightGrams": 2416,
+        "caughtAt": "2026-12-15T14:06:00.000Z"
+    },
+    {
+        "name": "Awie Dungun",
+        "rodNumber": 658,
+        "weightGrams": 2414,
+        "caughtAt": "2026-12-15T14:18:00.000Z"
+    },
+    {
+        "name": "faes",
+        "rodNumber": 578,
+        "weightGrams": 2410,
+        "caughtAt": "2026-12-15T13:53:00.000Z"
+    },
+    {
+        "name": "faes",
+        "rodNumber": 583,
+        "weightGrams": 2400,
+        "caughtAt": "2026-12-15T14:08:00.000Z"
+    },
+    {
+        "name": "kecek blasting",
+        "rodNumber": 573,
+        "weightGrams": 2392,
+        "caughtAt": "2026-12-15T14:04:00.000Z"
+    },
+    {
         "name": "ariz ndeerkk",
         "rodNumber": 25,
         "weightGrams": 2388,
@@ -180,10 +432,22 @@
         "caughtAt": "2026-12-15T13:39:00.000Z"
     },
     {
+        "name": "adan",
+        "rodNumber": 672,
+        "weightGrams": 2370,
+        "caughtAt": "2026-12-15T14:28:00.000Z"
+    },
+    {
         "name": "musman",
         "rodNumber": 20,
         "weightGrams": 2358,
         "caughtAt": "2026-12-15T13:40:00.000Z"
+    },
+    {
+        "name": "HANIF",
+        "rodNumber": 703,
+        "weightGrams": 2324,
+        "caughtAt": "2026-12-15T14:12:00.000Z"
     },
     {
         "name": "paih",
@@ -192,10 +456,34 @@
         "caughtAt": "2026-12-15T13:42:00.000Z"
     },
     {
+        "name": "shahrul",
+        "rodNumber": 585,
+        "weightGrams": 2322,
+        "caughtAt": "2026-12-15T13:52:00.000Z"
+    },
+    {
         "name": "ariz ndeerkk",
         "rodNumber": 25,
         "weightGrams": 2320,
         "caughtAt": "2026-12-15T13:45:00.000Z"
+    },
+    {
+        "name": "Mie Rajawali",
+        "rodNumber": 131,
+        "weightGrams": 2314,
+        "caughtAt": "2026-12-15T14:26:00.000Z"
+    },
+    {
+        "name": "mohd saiful",
+        "rodNumber": 607,
+        "weightGrams": 2290,
+        "caughtAt": "2026-12-15T14:08:00.000Z"
+    },
+    {
+        "name": "iwan",
+        "rodNumber": 662,
+        "weightGrams": 2274,
+        "caughtAt": "2026-12-15T14:21:00.000Z"
     },
     {
         "name": "mubin",
@@ -204,10 +492,34 @@
         "caughtAt": "2026-12-15T13:40:00.000Z"
     },
     {
+        "name": "Awie Dungun",
+        "rodNumber": 658,
+        "weightGrams": 2252,
+        "caughtAt": "2026-12-15T14:18:00.000Z"
+    },
+    {
         "name": "nazri",
         "rodNumber": 737,
         "weightGrams": 2246,
         "caughtAt": "2026-12-15T13:44:00.000Z"
+    },
+    {
+        "name": "adiqa",
+        "rodNumber": 98,
+        "weightGrams": 2244,
+        "caughtAt": "2026-12-15T14:13:00.000Z"
+    },
+    {
+        "name": "Luqman",
+        "rodNumber": 676,
+        "weightGrams": 2244,
+        "caughtAt": "2026-12-15T14:14:00.000Z"
+    },
+    {
+        "name": "afi firdaus",
+        "rodNumber": 17,
+        "weightGrams": 2242,
+        "caughtAt": "2026-12-15T13:50:00.000Z"
     },
     {
         "name": "-",
@@ -222,10 +534,40 @@
         "caughtAt": "2026-12-15T13:41:00.000Z"
     },
     {
+        "name": "keba",
+        "rodNumber": 699,
+        "weightGrams": 2230,
+        "caughtAt": "2026-12-15T13:43:00.000Z"
+    },
+    {
+        "name": "asan",
+        "rodNumber": 1,
+        "weightGrams": 2224,
+        "caughtAt": "2026-12-15T14:02:00.000Z"
+    },
+    {
         "name": "Kak Ji",
         "rodNumber": 35,
         "weightGrams": 2198,
         "caughtAt": "2026-12-15T13:40:00.000Z"
+    },
+    {
+        "name": "Luqman",
+        "rodNumber": 677,
+        "weightGrams": 2198,
+        "caughtAt": "2026-12-15T14:10:00.000Z"
+    },
+    {
+        "name": "suhaidi yusuf",
+        "rodNumber": 74,
+        "weightGrams": 2198,
+        "caughtAt": "2026-12-15T14:30:00.000Z"
+    },
+    {
+        "name": "kain batik",
+        "rodNumber": 684,
+        "weightGrams": 2180,
+        "caughtAt": "2026-12-15T14:19:00.000Z"
     },
     {
         "name": "jang",
@@ -234,10 +576,34 @@
         "caughtAt": "2026-12-15T13:46:00.000Z"
     },
     {
+        "name": "mie",
+        "rodNumber": 293,
+        "weightGrams": 2176,
+        "caughtAt": "2026-12-15T13:51:00.000Z"
+    },
+    {
+        "name": "Keba",
+        "rodNumber": 691,
+        "weightGrams": 2170,
+        "caughtAt": "2026-12-15T13:52:00.000Z"
+    },
+    {
+        "name": "iwan",
+        "rodNumber": 662,
+        "weightGrams": 2168,
+        "caughtAt": "2026-12-15T14:21:00.000Z"
+    },
+    {
         "name": "-",
         "rodNumber": 755,
         "weightGrams": 2148,
         "caughtAt": "2026-12-15T13:37:00.000Z"
+    },
+    {
+        "name": "bulat getey",
+        "rodNumber": 543,
+        "weightGrams": 2142,
+        "caughtAt": "2026-12-15T13:55:00.000Z"
     },
     {
         "name": "jay",
@@ -246,81 +612,51 @@
         "caughtAt": "2026-12-15T13:32:00.000Z"
     },
     {
+        "name": "Kecek 94 Blasting",
+        "rodNumber": 574,
+        "weightGrams": 2116,
+        "caughtAt": "2026-12-15T14:05:00.000Z"
+    },
+    {
+        "name": "kecek blasting",
+        "rodNumber": 573,
+        "weightGrams": 2116,
+        "caughtAt": "2026-12-15T14:05:00.000Z"
+    },
+    {
         "name": "asan",
         "rodNumber": 1,
         "weightGrams": 2110,
         "caughtAt": "2026-12-15T13:36:00.000Z"
     },
     {
+        "name": "anis",
+        "rodNumber": 628,
+        "weightGrams": 2110,
+        "caughtAt": "2026-12-15T13:54:00.000Z"
+    },
+    {
+        "name": "Azim Sayur",
+        "rodNumber": 121,
+        "weightGrams": 2107,
+        "caughtAt": "2026-12-15T14:12:00.000Z"
+    },
+    {
+        "name": "anis",
+        "rodNumber": 630,
+        "weightGrams": 2102,
+        "caughtAt": "2026-12-15T13:45:00.000Z"
+    },
+    {
+        "name": "QEBA",
+        "rodNumber": 716,
+        "weightGrams": 2088,
+        "caughtAt": "2026-12-15T13:54:00.000Z"
+    },
+    {
         "name": "-",
         "rodNumber": 755,
         "weightGrams": 2080,
         "caughtAt": "2026-12-15T13:48:00.000Z"
-    },
-    {
-        "name": "alifasnawi",
-        "rodNumber": 45,
-        "weightGrams": 2014,
-        "caughtAt": "2026-12-15T13:38:00.000Z"
-    },
-    {
-        "name": "Kak Ji",
-        "rodNumber": 35,
-        "weightGrams": 2000,
-        "caughtAt": "2026-12-15T13:40:00.000Z"
-    },
-    {
-        "name": "Adam",
-        "rodNumber": 686,
-        "weightGrams": 2000,
-        "caughtAt": "2026-12-15T13:48:00.000Z"
-    },
-    {
-        "name": "asan",
-        "rodNumber": 2,
-        "weightGrams": 1964,
-        "caughtAt": "2026-12-15T13:47:00.000Z"
-    },
-    {
-        "name": "Epi",
-        "rodNumber": 729,
-        "weightGrams": 1922,
-        "caughtAt": "2026-12-15T13:45:00.000Z"
-    },
-    {
-        "name": "amir",
-        "rodNumber": 735,
-        "weightGrams": 1908,
-        "caughtAt": "2026-12-15T13:43:00.000Z"
-    },
-    {
-        "name": "eri",
-        "rodNumber": 24,
-        "weightGrams": 1894,
-        "caughtAt": "2026-12-15T13:39:00.000Z"
-    },
-    {
-        "name": "Adam",
-        "rodNumber": 685,
-        "weightGrams": 1818,
-        "caughtAt": "2026-12-15T13:43:00.000Z"
-    },
-    {
-        "name": "apih",
-        "rodNumber": 4,
-        "weightGrams": 1744,
-        "caughtAt": "2026-12-15T13:36:00.000Z"
-    },
-    {
-        "name": "Adam",
-        "rodNumber": 685,
-        "weightGrams": 1574,
-        "caughtAt": "2026-12-15T13:43:00.000Z"
-    },
-    {
-        "name": "awang",
-        "rodNumber": 743,
-        "weightGrams": 1464,
-        "caughtAt": "2026-12-15T13:49:00.000Z"
     }
 ]
