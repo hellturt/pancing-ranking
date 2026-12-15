@@ -1,5 +1,11 @@
 [
     {
+        "name": "suak",
+        "rodNumber": 176,
+        "weightGrams": 2850,
+        "caughtAt": "2026-12-15T14:49:00.000Z"
+    },
+    {
         "name": "awie",
         "rodNumber": 185,
         "weightGrams": 2848,
@@ -216,10 +222,22 @@
         "caughtAt": "2026-12-15T14:00:00.000Z"
     },
     {
+        "name": "Man",
+        "rodNumber": 718,
+        "weightGrams": 2670,
+        "caughtAt": "2026-12-15T14:44:00.000Z"
+    },
+    {
         "name": "along",
         "rodNumber": 309,
         "weightGrams": 2658,
         "caughtAt": "2026-12-15T13:34:00.000Z"
+    },
+    {
+        "name": "Epi",
+        "rodNumber": 729,
+        "weightGrams": 2650,
+        "caughtAt": "2026-12-15T15:03:00.000Z"
     },
     {
         "name": "joee",
@@ -238,6 +256,24 @@
         "rodNumber": 207,
         "weightGrams": 2606,
         "caughtAt": "2026-12-15T13:44:00.000Z"
+    },
+    {
+        "name": "mat kim",
+        "rodNumber": 126,
+        "weightGrams": 2606,
+        "caughtAt": "2026-12-15T14:34:00.000Z"
+    },
+    {
+        "name": "aizudin latif",
+        "rodNumber": 161,
+        "weightGrams": 2606,
+        "caughtAt": "2026-12-15T14:57:00.000Z"
+    },
+    {
+        "name": "yed",
+        "rodNumber": 114,
+        "weightGrams": 2606,
+        "caughtAt": "2026-12-15T14:58:00.000Z"
     },
     {
         "name": "Suu Mj",
@@ -304,6 +340,12 @@
         "rodNumber": 567,
         "weightGrams": 2542,
         "caughtAt": "2026-12-15T14:07:00.000Z"
+    },
+    {
+        "name": "mat kim",
+        "rodNumber": 152,
+        "weightGrams": 2536,
+        "caughtAt": "2026-12-15T14:47:00.000Z"
     },
     {
         "name": "suak",
@@ -384,6 +426,12 @@
         "caughtAt": "2026-12-15T13:47:00.000Z"
     },
     {
+        "name": "Mie Rajawali",
+        "rodNumber": 132,
+        "weightGrams": 2464,
+        "caughtAt": "2026-12-15T14:31:00.000Z"
+    },
+    {
         "name": "syapik",
         "rodNumber": 96,
         "weightGrams": 2418,
@@ -432,6 +480,12 @@
         "caughtAt": "2026-12-15T13:39:00.000Z"
     },
     {
+        "name": "suhaidi yusuf",
+        "rodNumber": 74,
+        "weightGrams": 2376,
+        "caughtAt": "2026-12-15T14:36:00.000Z"
+    },
+    {
         "name": "adan",
         "rodNumber": 672,
         "weightGrams": 2370,
@@ -442,6 +496,12 @@
         "rodNumber": 20,
         "weightGrams": 2358,
         "caughtAt": "2026-12-15T13:40:00.000Z"
+    },
+    {
+        "name": "Saro",
+        "rodNumber": 138,
+        "weightGrams": 2336,
+        "caughtAt": "2026-12-15T14:33:00.000Z"
     },
     {
         "name": "HANIF",
@@ -598,65 +658,5 @@
         "rodNumber": 755,
         "weightGrams": 2148,
         "caughtAt": "2026-12-15T13:37:00.000Z"
-    },
-    {
-        "name": "bulat getey",
-        "rodNumber": 543,
-        "weightGrams": 2142,
-        "caughtAt": "2026-12-15T13:55:00.000Z"
-    },
-    {
-        "name": "jay",
-        "rodNumber": 738,
-        "weightGrams": 2140,
-        "caughtAt": "2026-12-15T13:32:00.000Z"
-    },
-    {
-        "name": "Kecek 94 Blasting",
-        "rodNumber": 574,
-        "weightGrams": 2116,
-        "caughtAt": "2026-12-15T14:05:00.000Z"
-    },
-    {
-        "name": "kecek blasting",
-        "rodNumber": 573,
-        "weightGrams": 2116,
-        "caughtAt": "2026-12-15T14:05:00.000Z"
-    },
-    {
-        "name": "asan",
-        "rodNumber": 1,
-        "weightGrams": 2110,
-        "caughtAt": "2026-12-15T13:36:00.000Z"
-    },
-    {
-        "name": "anis",
-        "rodNumber": 628,
-        "weightGrams": 2110,
-        "caughtAt": "2026-12-15T13:54:00.000Z"
-    },
-    {
-        "name": "Azim Sayur",
-        "rodNumber": 121,
-        "weightGrams": 2107,
-        "caughtAt": "2026-12-15T14:12:00.000Z"
-    },
-    {
-        "name": "anis",
-        "rodNumber": 630,
-        "weightGrams": 2102,
-        "caughtAt": "2026-12-15T13:45:00.000Z"
-    },
-    {
-        "name": "QEBA",
-        "rodNumber": 716,
-        "weightGrams": 2088,
-        "caughtAt": "2026-12-15T13:54:00.000Z"
-    },
-    {
-        "name": "-",
-        "rodNumber": 755,
-        "weightGrams": 2080,
-        "caughtAt": "2026-12-15T13:48:00.000Z"
     }
 ]
