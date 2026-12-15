@@ -178,12 +178,20 @@ button {
 
 .scoreboard-grid {
     display: grid;
-    grid-template-columns: repeat(10, minmax(0, 1fr));
-    gap: 3px;
+    /* grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 3px; */
+    grid-template-columns: repeat(70, 1fr);
+    gap: 8px;
     padding: 3px;
+    margin-bottom: 50px;
+}
+
+.scoreboard-grid .score-card:nth-child(-n+7) {
+    grid-column: span 10;
 }
 
 .score-card {
+    grid-column: span 7;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -235,7 +243,22 @@ button {
 
 @media (max-width: 1000px) {
     .scoreboard-grid {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
+        grid-template-columns: repeat(70, minmax(0, 1fr));
+    }
+
+    .score-card {
+        grid-column: span 10;
+    }
+
+}
+
+@media (max-width: 720px) {
+    .scoreboard-grid {
+        grid-template-columns: repeat(50, minmax(0, 1fr));
+    }
+
+    .score-card {
+        grid-column: span 10;
     }
 }
 
@@ -287,11 +310,15 @@ button {
     }
 
     .scoreboard-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(30, minmax(0, 1fr));
         gap: 2px;
     }
 
     .score-card {
         min-height: 105px;
+    }
+
+    .scoreboard-header {
+        padding: 16px;
     }
 }
