@@ -204,6 +204,12 @@
         "caughtAt": "2026-12-15T14:32:00.000Z"
     },
     {
+        "name": "mat kim",
+        "rodNumber": 127,
+        "weightGrams": 2746,
+        "caughtAt": "2026-12-16T15:46:00.000Z"
+    },
+    {
         "name": "mii",
         "rodNumber": 339,
         "weightGrams": 2744,
@@ -342,6 +348,12 @@
         "caughtAt": "2026-12-15T15:13:00.000Z"
     },
     {
+        "name": "Man",
+        "rodNumber": 720,
+        "weightGrams": 2690,
+        "caughtAt": "2026-12-16T15:41:00.000Z"
+    },
+    {
         "name": "-",
         "rodNumber": 296,
         "weightGrams": 2686,
@@ -364,6 +376,12 @@
         "rodNumber": 480,
         "weightGrams": 2680,
         "caughtAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+        "name": "afiq",
+        "rodNumber": 61,
+        "weightGrams": 2676,
+        "caughtAt": "2026-12-16T15:59:00.000Z"
     },
     {
         "name": "Man",
@@ -406,6 +424,12 @@
         "rodNumber": 220,
         "weightGrams": 2644,
         "caughtAt": "2026-12-15T15:27:00.000Z"
+    },
+    {
+        "name": "suhaidi yusuf",
+        "rodNumber": 74,
+        "weightGrams": 2644,
+        "caughtAt": "2026-12-16T03:56:00.000Z"
     },
     {
         "name": "Mizi RR Enterprise",
@@ -472,6 +496,12 @@
         "rodNumber": 155,
         "weightGrams": 2604,
         "caughtAt": "2026-12-15T13:39:00.000Z"
+    },
+    {
+        "name": "hanif polis",
+        "rodNumber": 64,
+        "weightGrams": 2602,
+        "caughtAt": "2026-12-15T16:09:00.000Z"
     },
     {
         "name": "jak",
@@ -628,35 +658,5 @@
         "rodNumber": 249,
         "weightGrams": 2518,
         "caughtAt": "2026-12-15T14:26:00.000Z"
-    },
-    {
-        "name": "adi",
-        "rodNumber": 566,
-        "weightGrams": 2518,
-        "caughtAt": "2026-12-15T15:00:00.000Z"
-    },
-    {
-        "name": "pokdi",
-        "rodNumber": 289,
-        "weightGrams": 2516,
-        "caughtAt": "2026-12-15T14:19:00.000Z"
-    },
-    {
-        "name": "amir binja",
-        "rodNumber": 332,
-        "weightGrams": 2514,
-        "caughtAt": "2026-12-15T13:40:00.000Z"
-    },
-    {
-        "name": "mohd saiful",
-        "rodNumber": 605,
-        "weightGrams": 2512,
-        "caughtAt": "2026-12-15T14:28:00.000Z"
-    },
-    {
-        "name": "suak",
-        "rodNumber": 176,
-        "weightGrams": 2508,
-        "caughtAt": "2026-12-15T13:47:00.000Z"
     }
 ]
